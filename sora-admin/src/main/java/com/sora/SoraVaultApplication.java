@@ -11,10 +11,10 @@ import org.springframework.boot.context.metrics.buffering.BufferingApplicationSt
  */
 
 @SpringBootApplication
-public class SoraVueApplication {
+public class SoraVaultApplication {
 
     public static void main(String[] args) {
-        SpringApplication application = new SpringApplication(SoraVueApplication.class);
+        SpringApplication application = new SpringApplication(SoraVaultApplication.class);
         application.setApplicationStartup(new BufferingApplicationStartup(2048));
         application.run(args);
         System.out.println("(♥◠‿◠)ﾉﾞ  RuoYi-Vue-Plus启动成功   ლ(´ڡ`ლ)ﾞ");
