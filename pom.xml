@@ -5,11 +5,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.sora</groupId>
-    <artifactId>sora-vue</artifactId>
+    <artifactId>sora-vault</artifactId>
     <version>${revision}</version>
 
-    <name>Sora-Vue</name>
-    <description>Sora-Vue管理系统</description>
+    <name>Sora-Vault</name>
+    <description>Sora-Vault管理系统</description>
 
     <properties>
         <revision>5.5.3</revision>
