@@ -1,0 +1,5 @@
+com.sora.common.web.config.CaptchaConfig
+com.sora.common.web.config.FilterConfig
+com.sora.common.web.config.I18nConfig
+com.sora.common.web.config.ResourcesConfig
+com.sora.common.web.config.UndertowConfig

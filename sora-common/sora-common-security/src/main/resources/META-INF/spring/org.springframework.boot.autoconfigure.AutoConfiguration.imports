@@ -1,0 +1,2 @@
+com.sora.common.security.handler.AllUrlHandler
+com.sora.common.security.config.SecurityConfig

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.sora</groupId>
+        <artifactId>sora-modules</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>sora-demo</artifactId>
+
+    <description>
+        demo模块
+    </description>
+
+    <dependencies>
+
+        <!-- 通用工具-->
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-doc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-sms</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-mail</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-redis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-idempotent</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-log</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-excel</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-security</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-ratelimiter</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-translation</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-sensitive</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-encrypt</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-common-websocket</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>

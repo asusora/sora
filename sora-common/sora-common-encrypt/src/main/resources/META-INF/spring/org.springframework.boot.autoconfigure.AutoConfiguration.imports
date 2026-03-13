@@ -1,0 +1,3 @@
+com.sora.common.encrypt.config.EncryptorAutoConfiguration
+com.sora.common.encrypt.config.ApiDecryptAutoConfiguration
+

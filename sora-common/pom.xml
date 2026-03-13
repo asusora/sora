@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>sora-vue</artifactId>
+        <groupId>com.sora</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>sora-common-bom</module>
+        <module>sora-common-social</module>
+        <module>sora-common-core</module>
+        <module>sora-common-doc</module>
+        <module>sora-common-excel</module>
+        <module>sora-common-idempotent</module>
+        <module>sora-common-job</module>
+        <module>sora-common-log</module>
+        <module>sora-common-mail</module>
+        <module>sora-common-mybatis</module>
+        <module>sora-common-oss</module>
+        <module>sora-common-ratelimiter</module>
+        <module>sora-common-redis</module>
+        <module>sora-common-satoken</module>
+        <module>sora-common-security</module>
+        <module>sora-common-sms</module>
+        <module>sora-common-web</module>
+        <module>sora-common-translation</module>
+        <module>sora-common-sensitive</module>
+        <module>sora-common-json</module>
+        <module>sora-common-encrypt</module>
+        <module>sora-common-websocket</module>
+        <module>sora-common-sse</module>
+    </modules>
+
+    <artifactId>sora-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        common 通用模块
+    </description>
+
+</project>

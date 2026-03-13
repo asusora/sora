@@ -1,0 +1,6 @@
+com.sora.common.translation.config.TranslationConfig
+com.sora.common.translation.core.impl.DeptNameTranslationImpl
+com.sora.common.translation.core.impl.DictTypeTranslationImpl
+com.sora.common.translation.core.impl.OssUrlTranslationImpl
+com.sora.common.translation.core.impl.UserNameTranslationImpl
+com.sora.common.translation.core.impl.NicknameTranslationImpl
