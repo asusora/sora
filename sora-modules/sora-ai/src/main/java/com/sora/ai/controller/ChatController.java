@@ -42,7 +42,7 @@ public class ChatController {
      * @param message
      * @return
      */
-    @GetMapping(value = "/stream", produces = "text/html;charset=UTF-8")
+    @GetMapping(value = "/stream", produces = "text/event-stream;charset=UTF-8")
     public Flux<String> chatStream(String message) {
         return consultantService.chatStream(message);
     }
