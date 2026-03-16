@@ -94,6 +94,11 @@
         </dependency>
 
         <dependency>
+            <groupId>com.sora</groupId>
+            <artifactId>sora-ai</artifactId>
+        </dependency>
+
+        <dependency>
             <groupId>de.codecentric</groupId>
             <artifactId>spring-boot-admin-starter-client</artifactId>
         </dependency>

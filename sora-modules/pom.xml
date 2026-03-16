@@ -15,6 +15,7 @@
         <module>sora-job</module>
         <module>sora-system</module>
         <module>sora-workflow</module>
+        <module>sora-ai</module>
     </modules>
 
     <artifactId>sora-modules</artifactId>

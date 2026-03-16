@@ -37,6 +37,7 @@ logging:
     org.springframework: warn
     org.mybatis.spring.mapper: error
     org.apache.fury: warn
+    dev.langchain4j: debug
   config: classpath:logback-plus.xml
 
 # 用户配置
